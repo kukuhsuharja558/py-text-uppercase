@@ -1,0 +1,1 @@
+import sys; path=sys.argv[1]; text=open(path,encoding='utf-8').read(); open(path,'w',encoding='utf-8').write(text.upper()); print(f"Converted {path} to uppercase")
